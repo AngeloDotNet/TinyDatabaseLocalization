@@ -35,7 +35,7 @@
         <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
         <!-- MIT fork of Pomelo.EntityFrameworkCore.MySql: https://github.com/microting/Pomelo.EntityFrameworkCore.MySql -->
         <!-- Replaces Pomelo 9.0.0, which supports only EF Core 9 and throws MissingMethodException on EF Core 10 -->
-        <PackageReference Include="Microting.EntityFrameworkCore.MySql" Version="10.0.14" />
+        <PackageReference Include="Microting.EntityFrameworkCore.MySql" Version="10.0.16" />
         <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
         <PackageReference Include="ZiggyCreatures.FusionCache" Version="2.10.0" />
         <PackageReference Include="ZiggyCreatures.FusionCache.Backplane.StackExchangeRedis" Version="2.10.0" />
