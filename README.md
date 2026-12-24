@@ -274,10 +274,10 @@ tests/
 ## Running the tests
 
 ```bash
-dotnet test
+dotnet run --project tests/TinyLocalization.IntegrationTests
 ```
 
-The integration tests use a real SQLite database stored in a temporary file and a real FusionCache instance, so they exercise the same code paths as an application.
+The tests run on xUnit v3, so the test project is an executable. The integration tests use a real SQLite database stored in a temporary file and a real FusionCache instance, so they exercise the same code paths as an application.
 
 ## Contributing
 
