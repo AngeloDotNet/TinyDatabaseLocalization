@@ -30,7 +30,7 @@
         <PackageReference Include="Microsoft.Extensions.Localization.Abstractions" Version="10.0.16" />
 
         <!-- Overrides the 2.6.2 required by Microting.EntityFrameworkCore.MySql to use the latest major version -->
-        <PackageReference Include="MySqlConnector" Version="3.0.0" />
+        <PackageReference Include="MySqlConnector" Version="3.1.0" />
         
         <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
         <!-- MIT fork of Pomelo.EntityFrameworkCore.MySql: https://github.com/microting/Pomelo.EntityFrameworkCore.MySql -->
