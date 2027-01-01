@@ -30,16 +30,16 @@
         <PackageReference Include="Microsoft.Extensions.Localization.Abstractions" Version="10.0.16" />
 
         <!-- Overrides the 2.6.2 required by Microting.EntityFrameworkCore.MySql to use the latest major version -->
-        <PackageReference Include="MySqlConnector" Version="3.0.0" />
+        <PackageReference Include="MySqlConnector" Version="3.1.1" />
         
         <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
         <!-- MIT fork of Pomelo.EntityFrameworkCore.MySql: https://github.com/microting/Pomelo.EntityFrameworkCore.MySql -->
         <!-- Replaces Pomelo 9.0.0, which supports only EF Core 9 and throws MissingMethodException on EF Core 10 -->
         <PackageReference Include="Microting.EntityFrameworkCore.MySql" Version="10.0.16" />
         <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
-        <PackageReference Include="ZiggyCreatures.FusionCache" Version="2.10.0" />
-        <PackageReference Include="ZiggyCreatures.FusionCache.Backplane.StackExchangeRedis" Version="2.10.0" />
-        <PackageReference Include="ZiggyCreatures.FusionCache.Serialization.SystemTextJson" Version="2.10.0" />
+        <PackageReference Include="ZiggyCreatures.FusionCache" Version="2.11.0" />
+        <PackageReference Include="ZiggyCreatures.FusionCache.Backplane.StackExchangeRedis" Version="2.11.0" />
+        <PackageReference Include="ZiggyCreatures.FusionCache.Serialization.SystemTextJson" Version="2.11.0" />
     </ItemGroup>
 
     <ItemGroup>
